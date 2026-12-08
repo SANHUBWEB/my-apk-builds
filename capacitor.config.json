@@ -1,0 +1,15 @@
+{
+  "appId": "com.example.myapp",
+  "appName": "My App",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "url": "https://sanhubweb.github.io/TV/",
+    "cleartext": false,
+    "allowNavigation": [
+      "sanhubweb.github.io"
+    ]
+  }
+}
