@@ -1,6 +1,6 @@
 {
   "appId": "com.example.myapp",
-  "appName": "Dishtv",
+  "appName": "TEST",
   "webDir": "www",
   "android": {
     "allowMixedContent": false
